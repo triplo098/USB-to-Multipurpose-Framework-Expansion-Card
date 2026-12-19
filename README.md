@@ -6,8 +6,9 @@ A custom Framework Laptop Expansion Card that exposes an FTDI FT232H (USB to Mul
 - USB to Bit-Bang
 - and more ...
 
-![framework_logo_and_card](images/framework_logo_and_card.jpg)
+Background, story behind the board and demos: [blog post](https://triplo098.github.io/posts/framework-ft232h-expansion-card/).
 
+![framework_logo_and_card](images/framework_logo_and_card.jpg)
 
 ## Table of Contents
 - [Pinout](#pinout)
